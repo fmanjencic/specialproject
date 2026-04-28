@@ -1,0 +1,37 @@
+body {
+    background-color: lavender;
+    font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+#container {
+    border: 1px solid purple;
+    background-image: linear-gradient(#FFB6C1, rgba(0, 0, 0, 0.5)),  url('./Screenshot_20260309_160704_Gallery.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 95vh;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    position: relative;
+}
+
+#timer1 {
+    position: absolute;
+    top: 180px;
+    left: 50%;
+    transform:translateX(-50%);
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.5em;
+}
+
+#msgForY {
+    position: absolute;
+    bottom: 100px;
+    color: #fff;
+    left: 50%;
+    transform:translateX(-50%);
+}
